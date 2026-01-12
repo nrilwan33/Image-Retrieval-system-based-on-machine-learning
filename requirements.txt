@@ -1,0 +1,7 @@
+Flask>=2.0
+faiss-cpu
+tensorflow>=2.10
+numpy
+Pillow
+duckduckgo_search
+requests

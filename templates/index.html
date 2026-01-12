@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CBIR — VGG19 + FAISS</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div>
+          <div class="title"><i class="fa-solid fa-image"></i> Content-Based Image Retrieval</div>
+          <div class="muted">Retrieval with VGG19 & FAISS</div>
+        </div>
+        <div class="actions">
+          <button id="choose-btn" class="btn ghost">Choose Image</button>
+          <input type="file" id="fileElem" accept="image/*" style="display:none">
+        </div>
+      </div>
+
+      <div class="uploader">
+        <div id="drop-area" class="drop-area" tabindex="0" aria-label="Upload image">
+          <h3>Drag & Drop or Click to Upload</h3>
+          <div class="muted">Supported formats: JPG, JPEG, PNG</div>
+
+          <div class="preview-row">
+            <div class="preview-thumb">
+              <img id="preview-img" src="#" alt="preview" style="display:none">
+            </div>
+            <div class="preview-meta">
+              <div id="file-name" class="muted">No file chosen</div>
+              <div class="controls">
+                <button id="clear-btn" class="btn ghost" style="display:none">Clear</button>
+                <button id="search-btn" class="btn" style="display:none">Search Similar Images</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="results">
+        <div class="results-header">
+          <h3>Similar Images</h3>
+          <div id="processing" class="processing" style="display:none"><div class="spinner"></div> Processing...</div>
+        </div>
+        <div id="results-grid" class="results-grid"></div>
+      </div>
+
+      <footer>Retrieval system using VGG19, FAISS and mobile friendly</footer>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+  </body>
+  </html>

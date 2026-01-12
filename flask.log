@@ -1,0 +1,268 @@
+nohup: ignoring input
+2026-01-11 20:30:45.010126: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-01-11 20:30:45.010589: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-01-11 20:30:45.067007: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-01-11 20:30:46.217501: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-01-11 20:30:46.218074: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/usr/local/python/3.12.1/lib/python3.12/site-packages/keras/src/export/tf2onnx_lib.py:8: FutureWarning: In the future `np.object` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, "object"):
+2026-01-11 20:30:46.798976: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.1.202:5000
+Press CTRL+C to quit
+ * Restarting with stat
+2026-01-11 20:30:47.715245: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-01-11 20:30:47.715858: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-01-11 20:30:47.770862: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-01-11 20:30:48.941581: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-01-11 20:30:48.942111: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/usr/local/python/3.12.1/lib/python3.12/site-packages/keras/src/export/tf2onnx_lib.py:8: FutureWarning: In the future `np.object` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, "object"):
+2026-01-11 20:30:49.521218: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+ * Debugger is active!
+ * Debugger PIN: 848-233-230
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 479ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 491ms/step
+127.0.0.1 - - [11/Jan/2026 20:31:12] "POST /search HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 288ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 299ms/step
+127.0.0.1 - - [11/Jan/2026 20:31:36] "POST /search HTTP/1.1" 200 -
+ * Detected change in '/workspaces/Image-Retrieval-system-based-on-machine-learning/download_dataset.py', reloading
+ * Restarting with stat
+2026-01-11 20:34:23.082296: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-01-11 20:34:23.082828: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-01-11 20:34:23.154241: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-01-11 20:34:24.298701: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-01-11 20:34:24.299256: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/usr/local/python/3.12.1/lib/python3.12/site-packages/keras/src/export/tf2onnx_lib.py:8: FutureWarning: In the future `np.object` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, "object"):
+2026-01-11 20:34:24.908232: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+ * Debugger is active!
+ * Debugger PIN: 848-233-230
+ * Detected change in '/workspaces/Image-Retrieval-system-based-on-machine-learning/download_dataset.py', reloading
+ * Restarting with stat
+2026-01-11 20:34:33.691420: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-01-11 20:34:33.691884: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-01-11 20:34:33.751052: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-01-11 20:34:34.941955: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-01-11 20:34:34.942492: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/usr/local/python/3.12.1/lib/python3.12/site-packages/keras/src/export/tf2onnx_lib.py:8: FutureWarning: In the future `np.object` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, "object"):
+2026-01-11 20:34:35.581346: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+ * Debugger is active!
+ * Debugger PIN: 848-233-230
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 446ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 458ms/step
+127.0.0.1 - - [11/Jan/2026 20:42:25] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:47:46] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:47:46] "HEAD /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:47:46] "HEAD /static/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:47:54] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:48:06] "HEAD /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:48:24] "HEAD /static/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:48:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:48:40] "GET /static/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:48:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:48:40] "GET /static/css/style.css HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 280ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 292ms/step
+127.0.0.1 - - [11/Jan/2026 20:49:25] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:49:26] "GET /images/Airplane/Airplane_16.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:49:26] "GET /images/Airplane/Airplane_33.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:49:26] "GET /images/Airplane/Airplane_35.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:49:26] "GET /images/Airplane/Airplane_39.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:49:26] "GET /images/Airplane/Airplane_19.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:49:26] "GET /images/Airplane/Airplane_6.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:49:26] "GET /images/Airplane/Airplane_26.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:49:26] "GET /images/Airplane/Airplane_1.jpeg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:49:26] "GET /images/Airplane/Airplane_38.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:49:26] "GET /images/Airplane/Airplane_21.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:49:39] "GET / HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 280ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 291ms/step
+127.0.0.1 - - [11/Jan/2026 20:50:11] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:11] "GET /images/Airplane/Airplane_48.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:11] "GET /images/Airplane/Airplane_5.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:11] "GET /images/Airplane/Airplane_28.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:11] "GET /images/Airplane/Airplane_17.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:11] "GET /images/Airplane/Airplane_27.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:11] "GET /images/Airplane/Airplane_32.jpeg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:24] "GET / HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 306ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 317ms/step
+127.0.0.1 - - [11/Jan/2026 20:50:45] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:45] "GET /images/Airplane/Airplane_22.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:45] "GET /images/Airplane/Airplane_24.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:45] "GET /images/Airplane/Airplane_14.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:45] "GET /images/Airplane/Airplane_30.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:45] "GET /images/Airplane/Airplane_3.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:45] "GET /images/Airplane/Airplane_12.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:50:49] "GET / HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 284ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 295ms/step
+127.0.0.1 - - [11/Jan/2026 20:51:28] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:51:28] "GET /images/Airplane/Airplane_4.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:51:28] "GET /images/Airplane/Airplane_10.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:51:28] "GET /images/Airplane/Airplane_2.jpeg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:51:45] "GET / HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 335ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 346ms/step
+127.0.0.1 - - [11/Jan/2026 20:51:45] "POST /search HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 356ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 367ms/step
+127.0.0.1 - - [11/Jan/2026 20:52:39] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:52:40] "GET /images/Airplane/Airplane_49.jpeg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:52:40] "GET /images/Airplane/Airplane_20.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:52:40] "GET /images/Airplane/Airplane_31.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:58:51] "GET /?id=19e07936-0738-4199-b04f-b1df0b37b29b&vscodeBrowserReqId=1768165128255 HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:58:51] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 20:58:51] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 20:58:51] "GET /?id=19e07936-0738-4199-b04f-b1df0b37b29b&vscodeBrowserReqId=1768165128255 HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:59:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:59:40] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 20:59:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 20:59:40] "GET /static/css/style.css HTTP/1.1" 304 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 306ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 318ms/step
+127.0.0.1 - - [11/Jan/2026 20:59:59] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:00:00] "GET /images/Airplane/Airplane_46.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:00:00] "GET /images/Airplane/Airplane_13.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:00:00] "GET /images/Airplane/Airplane_15.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:00:00] "GET /images/Airplane/Airplane_17.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:00:00] "GET /images/Airplane/Airplane_1.jpeg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:00:00] "GET /images/Airplane/Airplane_35.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:00:00] "GET /images/Airplane/Airplane_3.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:00:00] "GET /images/Airplane/Airplane_20.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:00:00] "GET /images/Airplane/Airplane_48.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:00:00] "GET /images/Airplane/Airplane_28.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:00:11] "GET / HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 282ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 298ms/step
+127.0.0.1 - - [11/Jan/2026 21:00:27] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:00:27] "GET /images/Airplane/Airplane_49.jpeg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:00:27] "GET /images/Airplane/Airplane_10.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:00:27] "GET /images/Airplane/Airplane_19.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:00:27] "GET /images/Airplane/Airplane_31.jpg HTTP/1.1" 304 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 329ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 341ms/step
+127.0.0.1 - - [11/Jan/2026 21:00:31] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:00:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:00:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:00:57] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:00:57] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:00:58] "GET / HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 316ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 328ms/step
+127.0.0.1 - - [11/Jan/2026 21:02:27] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:02:27] "GET /images/Airplane/Airplane_32.jpeg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:02:27] "GET /images/Airplane/Airplane_19.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:02:27] "GET /images/Airplane/Airplane_5.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:02:27] "GET /images/Airplane/Airplane_35.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:02:27] "GET /images/Airplane/Airplane_17.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:02:27] "GET /images/Airplane/Airplane_27.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:02:28] "GET /images/Airplane/Airplane_1.jpeg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:02:28] "GET /images/Airplane/Airplane_6.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:02:28] "GET /images/Airplane/Airplane_28.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:02:28] "GET /images/Airplane/Airplane_48.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:02:55] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:04:13] "GET /?id=835c115a-f1f5-48fd-8b55-84d942d43228&vscodeBrowserReqId=1768165450784 HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:04:13] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:04:13] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:04:13] "GET /?id=835c115a-f1f5-48fd-8b55-84d942d43228&vscodeBrowserReqId=1768165450784 HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:04:16] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:04:18] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:04:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:04:18] "GET /static/css/style.css HTTP/1.1" 304 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 364ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 384ms/step
+127.0.0.1 - - [11/Jan/2026 21:04:48] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:04:49] "GET /images/Airplane/Airplane_49.jpeg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:04:49] "GET /images/Airplane/Airplane_10.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:04:49] "GET /images/Airplane/Airplane_31.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:04:49] "GET /images/Airplane/Airplane_1.jpeg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:04:49] "GET /images/Airplane/Airplane_17.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:04:49] "GET /images/Airplane/Airplane_3.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:04:49] "GET /images/Airplane/Airplane_48.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:04:49] "GET /images/Airplane/Airplane_19.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:04:49] "GET /images/Airplane/Airplane_20.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:04:49] "GET /images/Airplane/Airplane_28.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:17:46] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [11/Jan/2026 21:20:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:20:42] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:20:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:20:42] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:21:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:21:50] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [11/Jan/2026 21:23:18] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [11/Jan/2026 21:23:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:23:24] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:23:24] "GET /static/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:23:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:24:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:24:39] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:24:39] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:24:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:24:40] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [11/Jan/2026 21:24:40] "GET /favicon.ico HTTP/1.1" 404 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 388ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 400ms/step
+127.0.0.1 - - [11/Jan/2026 21:25:17] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:25:17] "GET /images/Airplane/Airplane_28.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:25:17] "GET /images/Airplane/Airplane_42.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:25:17] "GET /images/Airplane/Airplane_1.jpeg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:25:17] "GET /images/Airplane/Airplane_35.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:25:17] "GET /images/Airplane/Airplane_14.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:25:17] "GET /images/Airplane/Airplane_15.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:25:17] "GET /images/Airplane/Airplane_19.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:25:17] "GET /images/Airplane/Airplane_17.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:25:17] "GET /images/Airplane/Airplane_48.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:25:17] "GET /images/Airplane/Airplane_16.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:25:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:25:50] "GET / HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 279ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 291ms/step
+127.0.0.1 - - [11/Jan/2026 21:26:18] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:26:18] "GET /images/Airplane/Airplane_39.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:26:18] "GET /images/Airplane/Airplane_21.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:26:18] "GET /images/Airplane/Airplane_22.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:26:18] "GET /images/Airplane/Airplane_6.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:26:18] "GET /images/Airplane/Airplane_40.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:26:23] "GET / HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 282ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 294ms/step
+127.0.0.1 - - [11/Jan/2026 21:31:57] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:31:58] "GET /images/Airplane/Airplane_50.jpeg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:31:58] "GET /images/Airplane/Airplane_20.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:31:58] "GET /images/Airplane/Airplane_1.jpeg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:31:58] "GET /images/Airplane/Airplane_35.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:31:58] "GET /images/Airplane/Airplane_42.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:31:58] "GET /images/Airplane/Airplane_28.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:31:58] "GET /images/Airplane/Airplane_49.jpeg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:31:58] "GET /images/Airplane/Airplane_48.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:31:58] "GET /images/Airplane/Airplane_17.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:31:58] "GET /images/Airplane/Airplane_27.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:23] "GET / HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 318ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 329ms/step
+127.0.0.1 - - [11/Jan/2026 21:32:36] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:36] "GET /images/Airplane/Airplane_30.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:36] "GET /images/Airplane/Airplane_24.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:36] "GET /images/Airplane/Airplane_12.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:36] "GET /images/Airplane/Airplane_29.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:36] "GET /images/Airplane/Airplane_38.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:36] "GET /images/Airplane/Airplane_10.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:36] "GET /images/Airplane/Airplane_33.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:36] "GET /images/Airplane/Airplane_2.jpeg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:36] "GET /images/Airplane/Airplane_4.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:44] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:32:50] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:32:50] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:32:50] "GET / HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 280ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 292ms/step
+127.0.0.1 - - [11/Jan/2026 21:33:38] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:33:38] "GET /images/Airplane/Airplane_20.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:33:38] "GET /images/Airplane/Airplane_17.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:33:38] "GET /images/Airplane/Airplane_50.jpeg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:33:38] "GET /images/Airplane/Airplane_28.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:33:38] "GET /images/Airplane/Airplane_42.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:33:38] "GET /images/Airplane/Airplane_49.jpeg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:33:38] "GET /images/Airplane/Airplane_35.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:33:38] "GET /images/Airplane/Airplane_48.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:33:38] "GET /images/Airplane/Airplane_27.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:33:38] "GET /images/Airplane/Airplane_1.jpeg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Jan/2026 21:34:02] "GET / HTTP/1.1" 200 -
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 314ms/step[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 332ms/step
+127.0.0.1 - - [11/Jan/2026 21:34:10] "POST /search HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:34:11] "GET /images/Airplane/Airplane_19.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Jan/2026 21:34:19] "GET / HTTP/1.1" 200 -
