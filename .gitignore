@@ -1,0 +1,31 @@
+# Ignore Python virtualenv and dataset images
+.venv/
+data/images/
+# Byte-compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Distribution/build
+build/
+dist/
+*.egg-info/
+
+__pycache__/
+*.pyc
+*.pkl
+*.faiss
+data/index.faiss
+data/mapping.pkl
+venv/
+.env
+*.egg-info/
+dist/
+.pytest_cache/
+instance/
+.venv/
+data/images/
+
+.venv/
+*.log
+*.pid
